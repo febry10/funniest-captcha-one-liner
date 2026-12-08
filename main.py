@@ -11,8 +11,8 @@ import os
 
 ONE_LINER = (
     "Please click every traffic light. "
-    "The one reflected in the puddle counts. "
-    "So does the one you already clicked twice."
+    "The puddle reflection counts. "
+    "You clicked that one twice, and I'm still not convinced you're human."
 )
 
 OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
